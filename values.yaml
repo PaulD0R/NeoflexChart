@@ -1,0 +1,15 @@
+replicaCount: 2
+appLabel: kubernetes_dorofeichuk_task1_pod
+containerPort: 8080
+
+image:
+  repository: pauldor/docker_dorofeichuk_task1
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  protocol: TCP
+  port: 80
+  targetPort: 8080
+  nodePort: 30080
