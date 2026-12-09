@@ -1,4 +1,4 @@
-replicaCount: 2
+replicaCount: 3
 appLabel: kubernetes_dorofeichuk_task1_pod
 containerPort: 8080
 

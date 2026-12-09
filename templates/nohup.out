@@ -1,0 +1,39 @@
+Forwarding from 192.168.0.123:8080 -> 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+E1209 18:32:43.690204    6211 portforward.go:385] "Unhandled Error" err="error copying from remote stream to local connection: readfrom tcp4 192.168.0.123:8080->192.168.0.123:33460: write tcp4 192.168.0.123:8080->192.168.0.123:33460: write: broken pipe"
+Handling connection for 8080
+Handling connection for 8080
+E1209 18:33:10.115622    6211 portforward.go:385] "Unhandled Error" err="error copying from remote stream to local connection: readfrom tcp4 192.168.0.123:8080->192.168.0.123:34544: write tcp4 192.168.0.123:8080->192.168.0.123:34544: write: broken pipe"
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+E1209 18:39:38.309322    6211 portforward.go:385] "Unhandled Error" err="error copying from remote stream to local connection: readfrom tcp4 192.168.0.123:8080->192.168.0.123:58926: write tcp4 192.168.0.123:8080->192.168.0.123:58926: write: broken pipe"
+E1209 18:39:38.322628    6211 portforward.go:385] "Unhandled Error" err="error copying from remote stream to local connection: readfrom tcp4 192.168.0.123:8080->192.168.0.123:47214: write tcp4 192.168.0.123:8080->192.168.0.123:47214: write: broken pipe"
+Handling connection for 8080
+Handling connection for 8080
+Handling connection for 8080
+E1209 18:42:09.347434    6211 portforward.go:374] "Unhandled Error" err="error creating forwarding stream for port 8080 -> 8080: Timeout occurred"
